@@ -203,8 +203,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
@@ -222,10 +222,11 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "daafcad07b7b9e7e",
+  "active": "c2475a7d7dd0d1ef",
   "lastOpenFiles": [
     "Guidelines.md",
     "Notas Importantes.md",
