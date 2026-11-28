@@ -1,5 +1,5 @@
 1 - Dust Whirlwind Cutter
-	- Hace un dash de altísima velocidad dejando un ciclón de cortes que se lleva por delante lo que hay.
+	- Hace un dash de altísima velocidad dejando un ciclón de cortes que se lleva por delante lo que se cruza.
 2 - Claws-Purifying Wind
 	- Levanta la espada por encima de su cabeza para luego hacer un corte que funciona como unas garras de viento.
 3 - Clean Storm Wind Tree
@@ -15,4 +15,4 @@
 8 - Primary Gale Slash
 	- Salta en el aire y balancea su espada para generar torrentes circulares de viento que cortan al oponente al instante.
 9 - Idaten Typhoon
-	- Back-flip  y mientras está boca abajo, desata una poderosa ráfaga de viento circular que corta cualquier cosa por debajo-
+	- Back-flip  y mientras está boca abajo, desata una poderosa ráfaga de viento circular que corta cualquier cosa por debajo.
