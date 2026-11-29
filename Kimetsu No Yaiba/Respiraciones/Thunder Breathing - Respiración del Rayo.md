@@ -1,8 +1,9 @@
 1 - Thunderclap and Flash
 	- Se desplaza a una velocidad muy alta y corta con fuerza.
-		Rokuren
-		- Una V
-		rwr
+		*Rokuren*
+		- Una variante del movimiento en el que repite 6 veces la postura en rápida sucesión, con cada vez acelera su velocidad y aumenta su fuerza con cada vez.
+		*Hachiren*
+		- Una variante del movimiento en el que repite 8 veces la postura en rápida sucesión, con cada vez acelera su velocidad y aumenta su fuerza con cada vez.
 
 2 - Rice Spirit
 	- Hace 5 cortes arqueados ecos de truenos en rápida sucesión.
