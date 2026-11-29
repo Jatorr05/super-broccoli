@@ -29,4 +29,4 @@
 	- Gira sus espadas circularmente a modo ventilador.
 
 11 - Sudden Throwing Strike
-	 Lanza las dos espadas que van girando para desgarrar al enemigo.
+	- Lanza las dos espadas que van girando para desgarrar al enemigo.
