@@ -1,5 +1,5 @@
 1 - Ice Slash
-	- Imbuye, al ejecutar un corte al aire lanza energía como un corte volador.
+	- Imbuye en hielo la hoja, al ejecutar un corte al aire lanza energía como un corte volador.
 
 2 - Snowfall
 	- Salta alto en el aire para hacer un corte matando al enemigos para no generar dolor, esto deja caer una pequeña nevada.
