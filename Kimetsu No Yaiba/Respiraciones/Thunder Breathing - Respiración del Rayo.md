@@ -1,5 +1,8 @@
 1 - Thunderclap and Flash
-	- Se desplaza a una velocidad muy alta y corta con fuerza, se puede repetir 6, 8 y a God Speed que provoca un gran desgaste a cambio de destrucción masiva.
+	- Se desplaza a una velocidad muy alta y corta con fuerza.
+		Rokuren
+		- Una V
+		rwr
 
 2 - Rice Spirit
 	- Hace 5 cortes arqueados ecos de truenos en rápida sucesión.
@@ -17,4 +20,4 @@
 	- Hace múltiples cortes imbuidos en rayo con un largo rango, que golpean al oponente a gran velocidad y a distancia.
 
 7 - Dragon God Of Thunder
-	- El usuario hace un gran dash en linea recta y acompañado de un Dragón de Rayo, este ataque tiene una velocidad casi imperceptible, superando la velocidad del sonido. 
+	- El usuario hace un gran dash en línea recta y acompañado de un Dragón de Rayo, este ataque tiene una velocidad casi imperceptible, superando la velocidad del sonido.
