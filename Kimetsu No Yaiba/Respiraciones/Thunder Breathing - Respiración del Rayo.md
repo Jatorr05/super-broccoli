@@ -5,7 +5,7 @@
 		*Hachiren*
 		- Una variante del movimiento en el que repite 8 veces la postura en rápida sucesión, con cada vez acelera su velocidad y aumenta su fuerza con cada vez.
 		*God Speed | Shinsoku*
-		- 
+		- La variante mas rápida de las 4 versiones, un corte de gran potencia y de velocidad imperceptible solo superada por la Séptima Postura. El uso múltiple, en este caso 2 veces, con poco espacio de tiempo entre ellas tiene una gran probabilidad de provocar lesiones irreversibles en las piernas.
 
 2 - Rice Spirit
 	- Hace 5 cortes arqueados ecos de truenos en rápida sucesión.
