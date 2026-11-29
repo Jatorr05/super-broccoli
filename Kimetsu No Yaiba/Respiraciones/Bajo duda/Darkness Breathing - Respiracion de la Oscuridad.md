@@ -35,10 +35,10 @@
 	- Este hechizo debe ser recitado con presición, ya que puede matar al usuario si se ejecuta de forma erronea, el usuario se partirá a si mismo con la espada, si el hechizo ha sido recitado correctamente, el usuario se divide en dos entidades, el mismo, y su "Anti yo" o "Sombra" o "Imagen espejo", esta tiene las mismas capacidades, inflije psicosis al usuario, y si se descontrola, la "Sombra" Toma libre albedrio
 
 13 - Nightmare Dance
-	- Tras imbuir la espada con un poderoso conjuro mental, se deberá dañar al oponente, echo esto, el usuario es capaz de moldear la realidad hasta cierto punto, y hacer ver a su enemigo aquello que más pueda desesperarlo, la mayor diferencia con otras tecnicas, es el control, y a demás, varias sombras pueden ser invocadas, también se puede modificar la apariencia que toman aliados
+	- Tras imbuir la espada con un poderoso conjuro mental, se deberá dañar al oponente, echo esto, el usuario es capaz de moldear la realidad hasta cierto punto, y hacer ver a su enemigo aquello que más pueda desesperarlo, la mayor diferencia con otras técnicas, es el control, y a demás, varias sombras pueden ser invocadas, también se puede modificar la apariencia que toman aliados
 
 14 - Endless Night
-	- El usuario deja salir toda su energia para dejarse imbuir por el poder de la noche, la sombra y todo aquello que alimenta el poder de esta respiración, la oscuridad emerge del usuario cubriendo el cielo, en la zona designada, el Usuario se convierte en una pesadilla viviente, que no terminará hasta que: O el usuario sea abatido, o el enemigo sea destruido, todas las demás respiraciones se ven potenciadas durante este periodo de tiempo, desgraciadamente, el efecto de Psicosis a aguantar es muy duro....
+	- El usuario deja salir toda su energía para dejarse imbuir por el poder de la noche, la sombra y todo aquello que alimenta el poder de esta respiración, la oscuridad emerge del usuario cubriendo el cielo, en la zona designada, el Usuario se convierte en una pesadilla viviente, que no terminará hasta que: O el usuario sea abatido, o el enemigo sea destruido, todas las demás respiraciones se ven potenciadas durante este periodo de tiempo, desgraciadamente, el efecto de Psicosis a aguantar es muy duro....
 
 15 - Hail of the Shadow Dragon
 	- Recitando la conjuración de una poderosa entidad onirica que habita en los panos sombiors, el usuario imboca a un dragón que envuelve la espada, el usuario se convierte en una borrosa figura veloz con el viento y con la ferocidad de un dragón.
