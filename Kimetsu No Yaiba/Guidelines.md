@@ -3,5 +3,9 @@
 - Reclutamiento
 - Entrenamiento Inicial
 - Pruebas de acceso 
-- Quinta Menguante
-- Primera Menguante
+- Quinta Menguante - Montaña
+- Primera Menguante - Tren
+- Sexta Creciente - Barrio Rojo
+- Quinta y Cuarta Creciente - Aldea de los Herreros
+- Nueva Sexta, Nueva Cuarta, Tercera, Segunda y Primera - Castillo Infinito
+- Kibutsuji Muzan
