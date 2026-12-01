@@ -1,3 +1,7 @@
+- Primeros contactos
+- Sexta Menguante
 - Reclutamiento
 - Entrenamiento Inicial
-- Pruebas de acceso 00FA
+- Pruebas de acceso 
+- Quinta Menguante
+- Primera Menguante
