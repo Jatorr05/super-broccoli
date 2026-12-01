@@ -1,4 +1,3 @@
 - Reclutamiento
 - Entrenamiento Inicial
-- Pruebas de acésso
-- 
+- Pruebas de acceso 00FA
