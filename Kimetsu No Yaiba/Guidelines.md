@@ -1,0 +1,4 @@
+- Reclutamiento
+- Entrenamiento Inicial
+- Pruebas de acésso
+- 
