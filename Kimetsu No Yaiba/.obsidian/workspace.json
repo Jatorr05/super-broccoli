@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Guidelines.md",
+                "file": "Personajes/Principales/Baiken.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Guidelines"
+              "title": "Baiken"
             }
           }
         ]
@@ -197,8 +197,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4223943c9262855a",
+  "active": "c2475a7d7dd0d1ef",
   "lastOpenFiles": [
+    "Personajes/Principales/Albedo.md",
+    "Personajes/Principales/Baiken.md",
+    "Guidelines.md",
     "Personajes/Mundo/12 Kizuki - Juuni Kizuki",
     "Respiraciones/Bajo duda/Darkness Breathing - Respiracion de la Oscuridad.md",
     "Respiraciones/Bajo duda/Snake Breathing - Respiración de la Serpiente.md",
@@ -217,7 +220,6 @@
     "Untitled.md",
     "Respiraciones/Untitled.md",
     "Respiraciones/Bajo duda",
-    "Guidelines.md",
     "Respiraciones",
     "Personajes/Principales/Yoriichi Kamado.md",
     "Personajes/Mundo/Yoru No Guardians",
