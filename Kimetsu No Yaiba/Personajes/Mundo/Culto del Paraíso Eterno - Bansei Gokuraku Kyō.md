@@ -1,0 +1,1 @@
+El culto al Paraíso Eterno, fue un culto dedicado a ciertas creencias Budistas, su ídolo central se trataba de un sacerdote de ojos arco-iris y de cabello caoba
