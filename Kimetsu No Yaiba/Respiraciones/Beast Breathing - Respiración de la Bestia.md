@@ -19,7 +19,7 @@
 7 - Spatial Awareness
 	- Utiliza sus sentidos sensoriales para identificar todo lo que este a su alrededor en un rango muy amplio llegando a sentir a todo ser vivo.
 
-8 - Hog Rush
+8 - Beast Rush
 	- Embiste contra el enemigo cortándolo varias veces en el proceso.
 
 9 - Extending Bendy Slash
