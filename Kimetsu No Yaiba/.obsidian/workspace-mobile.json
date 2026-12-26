@@ -15,7 +15,10 @@
               "state": {
                 "file": "Personajes/Principales/Baiken.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Baiken"
@@ -117,6 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
+            "file": "Personajes/Principales/Baiken.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -173,6 +177,12 @@
   },
   "active": "988c3a1ed9af966d",
   "lastOpenFiles": [
+    "Personajes/Principales/Fumiko Uzui.md",
+    "Personajes/Principales/Baiken.md",
+    "Personajes/Principales/Kiriomoe.md",
+    "Personajes/Principales/Laslow.md",
+    "Personajes/Principales/Yoriichi Kamado.md",
+    "Personajes/Principales/Yukko.md",
     "Guidelines.md",
     "Pasted image 20261209225937.png",
     "Notas Importantes.md"
