@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personajes/Principales/Baiken.md",
+                "file": "Personajes/Principales/Yukko.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Baiken"
+              "title": "Yukko"
             }
           }
         ]
@@ -120,7 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Personajes/Principales/Baiken.md",
+            "file": "Personajes/Principales/Yukko.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -177,9 +177,9 @@
   },
   "active": "988c3a1ed9af966d",
   "lastOpenFiles": [
-    "Personajes/Principales/Fumiko Uzui.md",
-    "Personajes/Principales/Baiken.md",
     "Personajes/Principales/Kiriomoe.md",
+    "Personajes/Principales/Baiken Yukishiro.md",
+    "Personajes/Principales/Fumiko Uzui.md",
     "Personajes/Principales/Laslow.md",
     "Personajes/Principales/Yoriichi Kamado.md",
     "Personajes/Principales/Yukko.md",
